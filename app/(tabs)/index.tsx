@@ -38,7 +38,7 @@ export default function HomeScreen() {
       <ThemedView style={styles.stepContainer}>
         <ThemedText type="subtitle">Step 2: Explore</ThemedText>
         <ThemedText>
-          {`Tap the Explore tab to learn more about what's included in this starter app.`}
+          {`Welcome ISI app.`}
         </ThemedText>
       </ThemedView>
       <ThemedView style={styles.stepContainer}>
@@ -60,6 +60,8 @@ const styles = StyleSheet.create({
     flexDirection: 'row',
     alignItems: 'center',
     gap: 8,
+    fontWeight: 500,
+    marginBottom: 16,
   },
   stepContainer: {
     gap: 8,
